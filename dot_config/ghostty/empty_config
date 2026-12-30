@@ -10,7 +10,7 @@ macos-window-buttons = hidden
 macos-titlebar-proxy-icon = hidden
 
 window-padding-x = 25
-window-padding-y = 15
+window-padding-y = 20
 
 shell-integration = zsh
 custom-shader = ~/.config/ghostty/shaders/cursor_blaze.glsl
